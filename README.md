@@ -1,15 +1,14 @@
-# The Kaleido [SubKt](https://github.com/Myaamori/SubKt) Project template
+# The Not Kaleido SubKt "project" template
 
 [![SubKt Compatibility](https://img.shields.io/badge/SubKt-0.1.27-blue)](https://github.com/LightArrowsEXE/SubKt)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 Clone this repo
 and copy all the files over
-when making a new fansubbing project.
+when making a new "fansubbing" "project".
 
 This template is designed to streamline the process
-of creating and maintaining subtitles for [Kaleido-subs](https://github.com/Kaleido-subs) projects,
-but is available publicly for other aspiring fansub projects to get started.
+of creating and maintaining subtitles for [CrappySubs](https://github.com/CrappySubs) "projects".
 
 ## Dependencies
 
@@ -100,21 +99,21 @@ It's highly recommended to set it in the `lyrics` file.
 
 ## Getting Started
 
-### 1. Project Setup
+### 1. "project" Setup
 
 1. **Use the Template Repository:**
 
-   Click the following button in the top-right of the [project-template](https://github.com/Kaleido-subs/project-template) GitHub repo.
+   Click the following button in the top-right of the [project-template](https://github.com/CrappySubs/project-template) GitHub repo.
 
    ![Github "Use this template" button](https://i.imgur.com/zT0SLVM.png)
 
-2. **Set up project files:**
+2. **Set up "project" files:**
 
    The project file should be updated on a per-project basis.
    This may also include the types of expected files,
    as well as metadata.
 
-   For a fairly regular project,
+   For a fairly regular "project",
    set up the following files:
 
    - Set up the `sub.properties` file.
@@ -130,7 +129,7 @@ It's highly recommended to set it in the `lyrics` file.
    - (Optional) Set up INS and Extra subtitle files.
    - Collect all the fonts and put them in the `episode/fonts/` directory (i.e. `01/fonts/`).
 
-3. **Build project:**
+3. **Build "project":**
 
    Use the Gradle wrapper to run tasks to build the project:
 
@@ -141,7 +140,7 @@ It's highly recommended to set it in the `lyrics` file.
    ./gradlew cleanmerge.01    # Clean merged subtitles
    ./gradlew mux.01           # Create final MKV
    ./gradlew torrent.01       # Create a torrent file for the final MKV
-   ./gradlew nyaa.01          # Upload the torrent file to Nyaa (requires a `sekrit.properties` file with authorization details)
+   ./gradlew nyaa.01          # Upload the torrent file to Nyaa (with the nyaa account that I definitely have) (requires a `sekrit.properties` file with authorization details)
 
    # Windows
    gradlew.bat chapters.01    # Generate chapters from dialogue file
@@ -218,11 +217,10 @@ that everyone on the team runs this script.
 ### releasepost
 
 A simple Python script to generate our common release post template.
+It will ask for neko urls,
+and create a /release command for [Nino](https://github.com/9vult/nino)
+and tweet for X or BlueSky, including hashtags
 
-Modify the base script to liking and run it.
-It asks for nyaa and neko urls,
-then creates a /release command for [Nino](https://github.com/9vult/nino)
-and tweet for X or BlueSky, including hashtags.
 
 ### tl_memory
 
@@ -296,5 +294,7 @@ and create a pull request with your changes,
 or create an issue.
 
 For further support,
-please contact either @LightArrowsEXE or @petzku
+please don't contact either LightArrowsEXE or petzku
 on the [Kaleido discord server](https://discord.com/servers/stalleido-subs-443264565069742080).
+
+This template is entirely a work of fiction. The files, scripts and fonts portrayed in it are the work of some guy’s imagination. Any resemblance to actual groups, living or dead (GJM), repositories or dialogue styling is entirely and totally coincidental.
